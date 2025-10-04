@@ -1,0 +1,44 @@
+version: '3.8'
+
+services: 
+  client1: 
+    build:
+      context: .
+      dockerfile: ClientKoDan\Dockerfile
+    ports:
+      - 8080:80
+  
+  client2: 
+    build:
+      context: .
+      dockerfile: ClientKoDan\Dockerfile
+    ports:
+      - 8081:81
+  
+  client3: 
+    build:
+      context: .
+      dockerfile: ClientKoDan\Dockerfile
+    ports:
+      - 8082:82
+
+  client4: 
+    build:
+      context: .
+      dockerfile: ClientKoDan\Dockerfile
+    ports:
+      - 8083:83
+  
+  client5: 
+    build:
+      context: .
+      dockerfile: ClientKoDan\Dockerfile
+    ports:
+      - 8084:84
+
+  client6: 
+    build:
+      context: .
+      dockerfile: ClientKoDan\Dockerfile
+    ports:
+      - 8085:85

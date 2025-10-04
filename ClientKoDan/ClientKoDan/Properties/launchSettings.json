@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ClientKoDan": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
